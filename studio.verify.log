@@ -1,0 +1,8 @@
+Loading CUDA runtime
+Loading VAE
+Loading BF16 text encoder
+Loading Wan pipeline
+Enabling CPU offload
+Running diffusion
+PROGRESS 50
+PROGRESS 99

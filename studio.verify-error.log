@@ -1,0 +1,2 @@
+D:\Documents\ChatGPT\cinetic movie maker\.venv-local\Lib\site-packages\transformers\utils\hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
